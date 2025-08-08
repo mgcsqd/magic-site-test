@@ -1,6 +1,7 @@
-@import "./tokens.css";
-@import "./globals.css";
-@import "./typography.css";
+@import "./tokens/pallete.css";
+@import "./tokens/typography.css";
+@import "./tokens/theme.css";
+@import "./tokens/space.css";
 
 :root {
   --background: #ffffff;

@@ -1,0 +1,55 @@
+:root {
+  /* Purple */
+  --purple-100: #a568fc;
+  --purple-200: #b474fc;
+  --purple-300: #c281fc;
+  --purple-400: #d08efb;
+
+  /* Violet */
+  --violet-100: #df9afb;
+  --violet-200: #e68ee8;
+  --violet-300: #ee81d5;
+  --violet-400: #f574c2;
+
+  /* Pink */
+  --pink-100: #fc68af;
+  --pink-200: #fc6196;
+  --pink-300: #fc5a7d;
+  --pink-400: #fd5264;
+
+  /* Red */
+  --red-100: #fd4b48;
+  --red-200: #fe5e38;
+  --red-300: #fe7026;
+  --red-400: #fe8213;
+
+  /* Orange */
+  --orange-100: #ff9500;
+  --orange-200: #ffa206;
+  --orange-300: #ffae0c;
+  --orange-400: #ffbb12;
+
+  /* Yellow */
+  --yellow-100: #ffc818;
+  --yellow-200: #e0ce1a;
+  --yellow-300: #c2d31c;
+  --yellow-400: #a3d81e;
+
+  /* Green */
+  --green-100: #84de20;
+  --green-200: #6dd950;
+  --green-300: #56d480;
+  --green-400: #40d0b0;
+
+  /* Mint */
+  --mint-100: #2bcbe0;
+  --mint-200: #35b5e8;
+  --mint-300: #40a0ef;
+  --mint-400: #4c8af6;
+
+  /* Blue */
+  --blue-100: #5874fe;
+  --blue-200: #685cfe;
+  --blue-300: #7c61fe;
+  --blue-400: #8a64fd;
+}
