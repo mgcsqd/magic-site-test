@@ -1,0 +1,34 @@
+.display {
+  font-size: var(--size-display);
+  line-height: var(--height-display);
+}
+
+h1 {
+  font-size: var(--size-h1);
+  line-height: var(--height-h1);
+}
+
+h2 {
+  font-size: var(--size-h2);
+  line-height: var(--height-h2);
+}
+
+h3 {
+  font-size: var(--size-h3);
+  line-height: var(--height-h3);
+}
+
+h4 {
+  font-size: var(--size-h4);
+  line-height: var(--height-h4);
+}
+
+body {
+  font-size: var(--size-body);
+  line-height: var(--height-body);
+}
+
+label {
+  font-size: var(--size-label);
+  line-height: var(--height-label);
+}
