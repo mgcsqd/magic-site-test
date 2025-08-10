@@ -1,0 +1,45 @@
+:root {
+  --background-color: var(--woodsmoke-1000);
+
+  --foreground-primary-rest: var(--woodsmoke-950);
+  --foreground-primary-hover: var(--woodsmoke-900);
+  --foreground-primary-active: var(--woodsmoke-800);
+
+  --foreground-secondary-rest: var(--woodsmoke-900);
+  --foreground-secondary-hover: var(--woodsmoke-800);
+  --foreground-secondary-active: var(--woodsmoke-700);
+
+  --foreground-tertiary-rest: var(--woodsmoke-800);
+  --foreground-tertiary-hover: var(--woodsmoke-700);
+  --foreground-tertiary-active: var(--woodsmoke-600);
+}
+
+.foreground-primary {
+  background-color: var(--foreground-primary-rest);
+}
+.foreground-primary:hover {
+  background-color: var(--foreground-primary-hover);
+}
+.foreground-primary:active {
+  background-color: var(--foreground-primary-active);
+}
+
+.foreground-secondary {
+  background-color: var(--foreground-secondary-rest);
+}
+.foreground-secondary:hover {
+  background-color: var(--foreground-secondary-hover);
+}
+.foreground-secondary:active {
+  background-color: var(--foreground-secondary-active);
+}
+
+.foreground-tertiary {
+  background-color: var(--foreground-tertiary-rest);
+}
+.foreground-tertiary:hover {
+  background-color: var(--foreground-tertiary-hover);
+}
+.foreground-tertiary:active {
+  background-color: var(--foreground-tertiary-active);
+}

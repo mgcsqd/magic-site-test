@@ -53,3 +53,38 @@
   --blue-300: #7c61fe;
   --blue-400: #8a64fd;
 }
+
+/*Neutals*/
+:root {
+  --woodsmoke-50: #f7f7f8;
+  --woodsmoke-100: #eeeef0;
+  --woodsmoke-200: #dadadd;
+  --woodsmoke-300: #b9bac0;
+  --woodsmoke-400: #93949d;
+  --woodsmoke-500: #767681;
+  --woodsmoke-600: #606169;
+  --woodsmoke-700: #4e4e56;
+  --woodsmoke-800: #434349;
+  --woodsmoke-900: #3b3c3f;
+  --woodsmoke-950: #19191b;
+  --woodsmoke-1000: #050608;
+}
+
+/*Whites*/
+
+:root {
+  --white-100: #ffffff;
+  --white-095: rgba(255, 255, 255, 0.95);
+  --white-090: rgba(255, 255, 255, 0.9);
+  --white-080: rgba(255, 255, 255, 0.8);
+  --white-070: rgba(255, 255, 255, 0.7);
+  --white-060: rgba(255, 255, 255, 0.6);
+  --white-050: rgba(255, 255, 255, 0.5);
+  --white-040: rgba(255, 255, 255, 0.4);
+  --white-030: rgba(255, 255, 255, 0.3);
+  --white-020: rgba(255, 255, 255, 0.2);
+  --white-010: rgba(255, 255, 255, 0.1);
+  --white-005: rgba(255, 255, 255, 0.05);
+  --white-003: rgba(255, 255, 255, 0.03);
+  --white-000: rgba(255, 255, 255, 0);
+}
