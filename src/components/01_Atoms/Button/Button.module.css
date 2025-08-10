@@ -1,22 +1,27 @@
 .accent {
-  background-color: var(--orange-100);
-  color: var(--white-100);
+  font-family: "HelveticaNeueCyr-Medium", Arial, sans-serif;
+  background-color: var(--green-100);
+  color: var(--woodsmoke-900);
   font-size: var(--size-body);
   line-height: var(--height-body);
-  padding: var(--space-100);
-  border-radius: var(--space-200);
+  padding: var(--space-175) var(--space-350);
+  border-radius: 1000;
 }
 
 .outline {
+  font-family: "HelveticaNeueCyr-Medium", Arial, sans-serif;
   border: 2px solid var(--orange-400);
+  padding: var(--space-175) var(--space-350);
   color: var(--orange-400);
   background-color: transparent;
 }
 
 .text {
+  font-family: "HelveticaNeueCyr-Medium", Arial, sans-serif;
   color: var(--text-primary);
   font-size: var(--size-body);
   line-height: var(--height-body);
-  padding: var(--space-100);
-  border-radius: var(--space-200);
+  background-color: rgba(0, 0, 0, 0);
+  border: none;
+  padding: var(--space-200) 0px;
 }

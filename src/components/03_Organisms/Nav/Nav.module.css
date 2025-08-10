@@ -1,0 +1,26 @@
+.nav {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--foreground-primary-rest);
+  padding: var(--space-200, 1rem) var(--space-400, 2rem);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  color: var(--text-primary);
+}
+
+.left {
+  display: flex;
+  gap: var(--space-200, 1rem);
+}
+
+.right {
+  display: flex;
+  align-items: center;
+}
+
+.navItem {
+  display: flex;
+}

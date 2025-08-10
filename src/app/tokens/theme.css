@@ -12,6 +12,14 @@
   --foreground-tertiary-rest: var(--woodsmoke-800);
   --foreground-tertiary-hover: var(--woodsmoke-700);
   --foreground-tertiary-active: var(--woodsmoke-600);
+
+  --text-primary: var(--white-100);
+  --text-secondary: var(--woodsmoke-300);
+  --text-tertiary: var(--woodsmoke-500);
+
+  --stroke-primary: var(--woodsmoke-700);
+  --stroke-secondary: var(--woodsmoke-600);
+  --stroke-tertiary: var(--woodsmoke-400);
 }
 
 .foreground-primary {
