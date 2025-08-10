@@ -1,1 +1,22 @@
-    
+.accent {
+  background-color: var(--orange-100);
+  color: var(--white-100);
+  font-size: var(--size-body);
+  line-height: var(--height-body);
+  padding: var(--space-100);
+  border-radius: var(--space-200);
+}
+
+.outline {
+  border: 2px solid var(--orange-400);
+  color: var(--orange-400);
+  background-color: transparent;
+}
+
+.text {
+  color: var(--text-primary);
+  font-size: var(--size-body);
+  line-height: var(--height-body);
+  padding: var(--space-100);
+  border-radius: var(--space-200);
+}

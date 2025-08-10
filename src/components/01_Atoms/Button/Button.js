@@ -1,32 +1,37 @@
 import React from "react";
 import PropTypes from "prop-types";
-import "./Button.css"; // Import styles for the button
+import styles from "./Button.module.css";
 
 const Button = ({
+  children,
   label,
   onClick,
   type = "button",
   disabled = false,
   className = "",
+  variant = "",
 }) => {
+  const variantClass = variant && styles[variant] ? styles[variant] : "";
   return (
     <button
       type={type}
-      className={`button ${className}`}
+      className={`${variantClass} ${className}`.trim()}
       onClick={onClick}
       disabled={disabled}
     >
-      {label}
+      {children || label}
     </button>
   );
 };
 
 Button.propTypes = {
-  label: PropTypes.string.isRequired, // Text to display on the button
-  onClick: PropTypes.func, // Function to call on button click
-  type: PropTypes.oneOf(["button", "submit", "reset"]), // Button type
-  disabled: PropTypes.bool, // Disable the button
-  className: PropTypes.string, // Additional CSS classes
+  children: PropTypes.node,
+  label: PropTypes.string,
+  onClick: PropTypes.func,
+  type: PropTypes.oneOf(["button", "submit", "reset"]),
+  disabled: PropTypes.bool,
+  className: PropTypes.string,
+  variant: PropTypes.string,
 };
 
 export default Button;
