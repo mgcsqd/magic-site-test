@@ -9,7 +9,6 @@ export default function Home() {
     <>
       <Nav />
       <Hero />
-      <Button variant="accent">test</Button>
     </>
   );
 }

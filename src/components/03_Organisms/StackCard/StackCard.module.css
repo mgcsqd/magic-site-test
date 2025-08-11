@@ -1,0 +1,14 @@
+.card {
+  background: var(--foreground-primary-rest);
+  color: var(--text-primary);
+  border-radius: var(--space-400, 16px);
+  padding: var(--space-200, 20px) var(--space-200, 20px) var(--space-600, 48px)
+    var(--space-200, 20px);
+  box-sizing: border-box;
+}
+
+.heading {
+  font-size: var(--size-h4);
+  line-height: var(--height-h4);
+  margin: 0;
+}

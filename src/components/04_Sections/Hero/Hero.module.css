@@ -5,8 +5,8 @@
   width: 100vw;
   height: 100vh;
   overflow: hidden;
-  padding-left: var(--base-margin, 2rem);
-  padding-right: var(--base-margin, 2rem);
+  padding-left: var(--space-800);
+  padding-right: var(--space-800);
   box-sizing: border-box;
 }
 
@@ -14,7 +14,7 @@
   position: absolute;
   top: 50%;
   left: 50%;
-  width: calc(100vw - 2 * var(--base-margin, 2rem));
+  width: calc(100vw - 2 * var(--space-800));
   min-width: 0;
   height: auto;
   transform: translate(-50%, -50%);
