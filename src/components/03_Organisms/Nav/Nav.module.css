@@ -1,19 +1,30 @@
+.inner {
+  padding: var(--space-100);
+  border-radius: 1000px;
+  background: var(--foreground-primary-rest);
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
 .nav {
   width: 100%;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: var(--foreground-primary-rest);
-  padding: var(--space-200, 1rem) var(--space-400, 2rem);
-  position: sticky;
+  padding: var(--space-200) var(--base-margin);
+  position: fixed;
   top: 0;
+  left: 0;
+  right: 0;
   z-index: 100;
   color: var(--text-primary);
 }
 
 .left {
   display: flex;
-  gap: var(--space-200, 1rem);
+  gap: var(--space-200);
+  padding: 0 var(--space-200);
 }
 
 .right {
