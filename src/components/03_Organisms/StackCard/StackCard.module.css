@@ -1,12 +1,11 @@
 .card {
   background: var(--foreground-primary-rest);
   color: var(--text-primary);
-  border-radius: var(--space-400, 16px);
+  border-radius: var(--space-400);
   border: 1px solid var(--stroke-primary);
-  padding: var(--space-200, 20px) var(--space-200, 20px) var(--space-600, 48px)
-    var(--space-200, 20px);
+  padding: var(--space-250) var(--space-250) var(--space-600) var(--space-250);
   box-sizing: border-box;
-  width: 250vw;
+  min-width: 20vw;
 }
 
 .heading {
