@@ -1,0 +1,22 @@
+.stackSection {
+  width: 100vw;
+  overflow: hidden;
+  padding-top: var(--space-200, 1rem);
+  padding-bottom: var(--space-200, 1rem);
+  box-sizing: border-box;
+}
+
+.scroller {
+  display: flex;
+  gap: var(--space-50);
+  animation: scroll-x 20s linear infinite;
+}
+
+@keyframes scroll-x {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
