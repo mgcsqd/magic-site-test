@@ -1,5 +1,5 @@
 .accent {
-  font-family: "HelveticaNeueCyr-Medium", Arial, sans-serif;
+  font-family: "HelveticaNeueCyr-Bold", Arial, sans-serif;
   background-color: var(--green-100);
   color: var(--woodsmoke-900);
   font-size: var(--size-body);
@@ -17,7 +17,7 @@
 }
 
 .text {
-  font-family: "HelveticaNeueCyr-Medium", Arial, sans-serif;
+  font-family: "HelveticaNeueCyr-Bold", Arial, sans-serif;
   color: var(--text-primary);
   font-size: var(--size-body);
   line-height: var(--height-body);
