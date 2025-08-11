@@ -1,8 +1,8 @@
 .stackSection {
   width: 100vw;
   overflow: hidden;
-  padding-top: var(--space-200, 1rem);
-  padding-bottom: var(--space-200, 1rem);
+  padding-top: var(--space-400);
+  padding-bottom: var(--space-400);
   box-sizing: border-box;
 }
 

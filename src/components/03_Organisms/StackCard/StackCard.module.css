@@ -6,6 +6,7 @@
   padding: var(--space-250) var(--space-250) var(--space-600) var(--space-250);
   box-sizing: border-box;
   min-width: 20vw;
+  min-height: 20vh;
 }
 
 .heading {
