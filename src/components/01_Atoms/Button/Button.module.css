@@ -9,7 +9,7 @@
 }
 
 .outline {
-  font-family: "HelveticaNeueCyr-Medium", Arial, sans-serif;
+  font-family: "HelveticaNeueCyr-Roman", Arial, sans-serif;
   border: 2px solid var(--orange-400);
   padding: var(--space-175) var(--space-350);
   color: var(--orange-400);
@@ -17,7 +17,7 @@
 }
 
 .text {
-  font-family: "HelveticaNeueCyr-Bold", Arial, sans-serif;
+  font-family: "HelveticaNeueCyr-Medium", Arial, sans-serif;
   color: var(--text-primary);
   font-size: var(--size-body);
   line-height: var(--height-body);
