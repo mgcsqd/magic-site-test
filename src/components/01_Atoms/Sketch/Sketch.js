@@ -251,11 +251,20 @@ export default function ShaderSketch({
   ]);
 
   return (
-    <div className={`${styles.sketchBg} ${className || ""}`}>
-      <canvas
-        ref={canvasRef}
-        style={{ width: "100%", height: "100%", display: "block" }}
-      />
+    <div className={`${styles.sketchBg} ${className || ""}`}> 
+      <svg width="100%" height="100%" viewBox="0 0 100 100" style={{ position: "absolute", inset: 0, width: "100%", height: "100%" }}>
+        <defs>
+          <clipPath id="circleClip">
+            <circle cx="50" cy="50" r="50" />
+          </clipPath>
+        </defs>
+        <foreignObject x="0" y="0" width="100" height="100" clipPath="url(#circleClip)">
+          <canvas
+            ref={canvasRef}
+            style={{ width: "100%", height: "100%", display: "block" }}
+          />
+        </foreignObject>
+      </svg>
     </div>
   );
 }
