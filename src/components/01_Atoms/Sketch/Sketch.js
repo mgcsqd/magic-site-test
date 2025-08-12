@@ -1,12 +1,13 @@
 "use client";
 import { useEffect, useRef } from "react";
+import styles from "./Sketch.module.css";
 
 export default function ShaderSketch({
   className,
-  paletteA = "#816467",
-  paletteB = "#85848A",
-  paletteC = "#C9B8D6",
-  paletteD = "#15B07F",
+  paletteA = "#FD4B4B",
+  paletteB = "#FE7026",
+  paletteC = "#E68EE8",
+  paletteD = "#FF9500",
   animationSpeed = 1.0,
   noiseScale = 1.0,
   noiseIntensity = 1.0,
@@ -250,14 +251,7 @@ export default function ShaderSketch({
   ]);
 
   return (
-    <div
-      style={{
-        width: "100%",
-        height: "100%",
-        minHeight: 300,
-        position: "relative",
-      }}
-    >
+    <div className={`${styles.sketchBg} ${className || ""}`}>
       <canvas
         ref={canvasRef}
         style={{ width: "100%", height: "100%", display: "block" }}
