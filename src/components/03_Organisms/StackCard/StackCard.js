@@ -4,7 +4,7 @@ import styles from "./StackCard.module.css";
 const StackCard = ({ children }) => {
   return (
     <div className={styles.card}>
-      <h4 className={styles.heading}>{children}</h4>
+      <p className={styles.heading}>{children}</p>
     </div>
   );
 };
