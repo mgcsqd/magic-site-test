@@ -13,12 +13,22 @@
 
 .heroContainer {
   position: relative;
+  display: flex;
+  align-items: end;
+  justify-content: center;
   width: 100vw;
   height: 100vh;
   overflow: hidden;
   padding-left: var(--space-800);
   padding-right: var(--space-800);
+  padding-bottom: var(--space-300);
   box-sizing: border-box;
+}
+
+.heroSubtitle {
+  font-size: var(--size-h4);
+  line-height: var(--height-h4);
+  text-align: center;
 }
 
 .heroLogo {

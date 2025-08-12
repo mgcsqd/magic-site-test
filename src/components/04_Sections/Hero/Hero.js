@@ -79,6 +79,10 @@ const Hero = () => {
             </filter>
           </defs>
         </svg>
+        <div className={styles.heroSubtitle}>
+          Creative studio <br />
+          for the future
+        </div>
       </div>
     </>
   );
