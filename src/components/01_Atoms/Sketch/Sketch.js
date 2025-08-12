@@ -1,3 +1,4 @@
+"use client";
 import { useEffect, useRef } from "react";
 
 export default function ShaderSketch({
@@ -250,7 +251,6 @@ export default function ShaderSketch({
 
   return (
     <div
-      className={className}
       style={{
         width: "100%",
         height: "100%",

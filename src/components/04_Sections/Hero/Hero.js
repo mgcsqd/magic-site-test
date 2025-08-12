@@ -1,9 +1,10 @@
 import React from "react";
 import styles from "./Hero.module.css";
-
+import SketchComponent from "../../01_Atoms/Sketch/Sketch";
 const Hero = () => {
   return (
     <div className={styles.heroContainer}>
+      <SketchComponent className={styles.sketchBg} />
       <svg
         width="1664"
         height="379"
