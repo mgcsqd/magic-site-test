@@ -68,7 +68,7 @@ export default function FormSection() {
           </div>
 
           {/* Right: Info card */}
-          <div className={styles.card}>
+          <div className={`${styles.card} ${styles.offerDescription}`}>
             <p className={styles.infoText}>
               For your convenience, we offer a free analysis of your business.
               This way, you can assess our competencies and proposed solutions.

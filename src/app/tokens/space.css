@@ -91,29 +91,55 @@
 }
 
 :root {
-  /* Default values for desktop */
-  --size-display: var(--space-1700);
-  --size-h1: var(--space-1200);
-  --size-h2: var(--space-825);
-  --size-h3: var(--space-600);
-  --size-h4: var(--space-400);
-  --size-body: var(--space-300);
-  --size-label: var(--space-200);
+  /* font sizes */
+  --size-display: var(--space-550);
+  --size-h1: var(--space-375);
+  --size-h2: var(--space-325);
+  --size-h3: var(--space-275);
+  --size-h4: var(--space-250);
+  --size-body: var(--space-200);
+  --size-label: var(--space-175);
 
-  --height-display: var(--space-1700);
-  --height-h1: var(--space-1200);
-  --height-h2: var(--space-825);
-  --height-h3: var(--space-650);
-  --height-h4: var(--space-425);
-  --height-body: var(--space-350);
-  --height-label: var(--space-200);
-
-  --base-margin: 2rem;
+  /* line heights */
+  --height-display: var(--space-825);
+  --height-h1: var(--space-375);
+  --height-h2: var(--space-350);
+  --height-h3: var(--space-275);
+  --height-h4: var(--space-275);
+  --height-body: var(--space-250);
+  --height-label: var(--space-175);
+  --base-margin: var(--space-200);
 }
 
-/* Tablet breakpoint */
-@media (max-width: 833px) {
+/* Tablet ≥ 768px */
+@media (min-width: 768px) {
   :root {
+    /* font sizes */
+    --size-display: var(--space-925);
+    --size-h1: var(--space-650);
+    --size-h2: var(--space-525);
+    --size-h3: var(--space-450);
+    --size-h4: var(--space-400);
+    --size-body: var(--space-275);
+    --size-label: var(--space-200);
+
+    /* line heights */
+    --height-display: var(--space-925);
+    --height-h1: var(--space-650);
+    --height-h2: var(--space-525);
+    --height-h3: var(--space-525);
+    --height-h4: var(--space-425);
+    --height-body: var(--space-300);
+    --height-label: var(--space-200);
+
+    --base-margin: var(--space-400);
+  }
+}
+
+/* Desktop ≥ 1024px */
+@media (min-width: 1024px) {
+  :root {
+    /* font sizes */
     --size-display: var(--space-1700);
     --size-h1: var(--space-1200);
     --size-h2: var(--space-825);
@@ -122,37 +148,15 @@
     --size-body: var(--space-300);
     --size-label: var(--space-200);
 
-    --height-display: var(--space-1500);
-    --height-h1: var(--space-1025);
+    /* line heights */
+    --height-display: var(--space-1700);
+    --height-h1: var(--space-1200);
     --height-h2: var(--space-825);
     --height-h3: var(--space-650);
     --height-h4: var(--space-425);
     --height-body: var(--space-350);
     --height-label: var(--space-200);
 
-    --base-margin: 1rem;
-  }
-}
-
-/* Mobile breakpoint */
-@media (max-width: 393px) {
-  :root {
-    --size-display: var(--space-175);
-    --size-h1: var(--space-125);
-    --size-h2: var(--space-825);
-    --size-h3: var(--space-575);
-    --size-h4: var(--space-400);
-    --size-body: var(--space-300);
-    --size-label: var(--space-200);
-
-    --height-display: var(--space-175);
-    --height-h1: var(--space-125);
-    --height-h2: var(--space-825);
-    --height-h3: var(--space-650);
-    --height-h4: var(--space-425);
-    --height-body: var(--space-350);
-    --height-label: var(--space-200);
-
-    --base-margin: 1rem;
+    --base-margin: var(--space-400);
   }
 }

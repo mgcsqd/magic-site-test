@@ -20,6 +20,12 @@
   padding: var(--space-400);
 }
 
+.offerDescription {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
 .title {
   font-size: var(--size-h1);
   line-height: var(--height-h1);

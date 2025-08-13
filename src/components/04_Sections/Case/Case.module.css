@@ -11,7 +11,6 @@
 }
 
 .caseCard:hover {
-  transform: translateY(-4px);
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
 }
 
@@ -61,7 +60,8 @@
   background: var(--foreground-secondary-rest);
   color: var(--text-primary);
   padding: var(--space-50) var(--space-150);
-  border-radius: var(--space-100);
+  border-radius: var(--space-400);
+  border: var(--stroke-primary);
   font-size: var(--size-label);
   font-weight: 600;
   text-transform: uppercase;

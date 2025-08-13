@@ -5,8 +5,22 @@
   border: 1px solid var(--stroke-primary);
   padding: var(--space-250) var(--space-250) var(--space-600) var(--space-250);
   box-sizing: border-box;
-  min-width: 20vw;
+  min-width: 300px;
   min-height: 20vh;
+}
+
+@media (min-width: 768px) {
+  .card {
+    min-width: 50vw;
+    min-height: 30vh;
+  }
+}
+
+@media (min-width: 1024px) {
+  .card {
+    min-width: 40vw;
+    min-height: 20vh;
+  }
 }
 
 .heading {
