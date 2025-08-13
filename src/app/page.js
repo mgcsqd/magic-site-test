@@ -8,6 +8,7 @@ import StackSection from "@/components/04_Sections/Stacks/StackSection";
 import Team from "@/components/04_Sections/Team/Team";
 import ShaderSketch from "@/components/01_Atoms/Sketch/Sketch";
 import Case from "@/components/04_Sections/Case/Case";
+import FormSection from "@/components/04_Sections/Form/Form"; // Import the new Form section
 import { getFeaturedCases } from "@/lib/cases";
 
 export default function Home() {
@@ -40,6 +41,8 @@ export default function Home() {
           </div>
         </section>
       )}
+
+      <FormSection />
     </>
   );
 }
