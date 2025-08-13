@@ -20,11 +20,13 @@ export default function Home() {
       <Hero />
       <StackSection />
 
+      <Team />
+
       {/* Featured Cases Section */}
       {featuredCases.length > 0 && (
         <section className={styles.featuredCases}>
           <div className={styles.container}>
-            <h2 className={styles.sectionTitle}>Featured Work</h2>
+            <h1 className={styles.sectionTitle}>Featured Work</h1>
             <div className={styles.casesGrid}>
               {featuredCases.map((caseItem) => (
                 <Case key={caseItem.slug} {...caseItem} featured={true} />
@@ -38,8 +40,6 @@ export default function Home() {
           </div>
         </section>
       )}
-
-      <Team />
     </>
   );
 }

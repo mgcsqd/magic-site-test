@@ -1,12 +1,12 @@
 .caseCard {
   display: block;
-  background: white;
-  border-radius: var(--space-md);
+  background: var(--foreground-primary-rest);
+  border-radius: var(--space-200);
   overflow: hidden;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
   transition: all 0.3s ease;
   text-decoration: none;
-  color: inherit;
+  color: var(--text-primary);
   position: relative;
 }
 
@@ -34,56 +34,56 @@
 
 .featuredBadge {
   position: absolute;
-  top: var(--space-md);
-  right: var(--space-md);
-  background: var(--color-accent);
-  color: white;
-  padding: var(--space-xs) var(--space-sm);
-  border-radius: var(--space-xs);
-  font-size: var(--font-size-xs);
+  top: var(--space-200);
+  right: var(--space-200);
+  background: var(--foreground-secondary-rest);
+  color: var(--text-primary);
+  padding: var(--space-100) var(--space-200);
+  border-radius: var(--space-100);
+  font-size: var(--size-label);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.5px;
 }
 
 .content {
-  padding: var(--space-lg);
+  padding: var(--space-200);
 }
 
 .header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: var(--space-md);
+  margin-bottom: var(--space-200);
 }
 
 .category {
-  background: var(--color-primary);
-  color: white;
-  padding: var(--space-xs) var(--space-sm);
-  border-radius: var(--space-xs);
-  font-size: var(--font-size-xs);
+  background: var(--foreground-secondary-rest);
+  color: var(--text-primary);
+  padding: var(--space-50) var(--space-150);
+  border-radius: var(--space-100);
+  font-size: var(--size-label);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.5px;
 }
 
 .date {
-  color: var(--color-text-secondary);
-  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+  font-size: var(--size-label);
 }
 
 .title {
-  font-size: var(--font-size-lg);
+  font-size: var(--size-h3);
   font-weight: 700;
-  margin-bottom: var(--space-sm);
-  color: var(--color-text-primary);
+  margin-bottom: var(--space-100);
+  color: var(--text-primary);
   line-height: 1.3;
 }
 
 .summary {
-  color: var(--color-text-secondary);
-  margin-bottom: var(--space-md);
+  color: var(--text-secondary);
+  margin-bottom: var(--space-200);
   line-height: 1.6;
   display: -webkit-box;
   -webkit-line-clamp: 3;
@@ -93,31 +93,31 @@
 }
 
 .client {
-  font-size: var(--font-size-sm);
-  color: var(--color-text-secondary);
-  margin-bottom: var(--space-md);
+  font-size: var(--size-label);
+  color: var(--text-secondary);
+  margin-bottom: var(--space-200);
   font-style: italic;
 }
 
 .tags {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-xs);
-  margin-bottom: var(--space-md);
+  gap: var(--space-50);
+  margin-bottom: var(--space-200);
 }
 
 .tag {
-  background: var(--color-background-secondary);
-  padding: var(--space-xs) var(--space-sm);
-  border-radius: var(--space-xs);
-  font-size: var(--font-size-xs);
-  color: var(--color-text-secondary);
+  background: var(--foreground-tertiary-rest);
+  padding: var(--space-50) var(--space-150);
+  border-radius: var(--space-100);
+  font-size: var(--size-label);
+  color: var(--text-tertiary);
 }
 
 .readMore {
-  color: var(--color-primary);
+  color: var(--foreground-secondary-rest);
   font-weight: 600;
-  font-size: var(--font-size-sm);
+  font-size: var(--size-label);
   margin-top: auto;
 }
 
@@ -125,6 +125,6 @@
   .header {
     flex-direction: column;
     align-items: flex-start;
-    gap: var(--space-xs);
+    gap: var(--space-50);
   }
 }

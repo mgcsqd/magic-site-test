@@ -32,14 +32,17 @@ We implemented a comprehensive solution using:
 ## Key Features
 
 ### Real-time Collaboration
+
 Users can collaborate in real-time with live updates and instant notifications.
 
 ### Advanced Analytics
+
 Comprehensive dashboard with detailed insights and reporting capabilities.
 
 ![Analytics Dashboard](/cases/Testimage-2.png)
 
 ### Mobile-First Design
+
 Responsive design that works perfectly across all devices.
 
 ## Results
