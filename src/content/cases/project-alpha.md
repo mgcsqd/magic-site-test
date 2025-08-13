@@ -6,7 +6,7 @@ category: "Web Development"
 client: "Tech Startup Inc."
 duration: "3 months"
 featured: true
-image: "/cases/project-alpha-hero.jpg"
+image: "/cases/Testimage-1.jpg"
 tags: ["React", "Node.js", "MongoDB"]
 ---
 
@@ -18,7 +18,7 @@ Project Alpha was a groundbreaking initiative that reimagined how users interact
 
 The client needed a modern, scalable web application that could handle thousands of concurrent users while maintaining excellent performance and user experience.
 
-![Project Overview](/cases/project-alpha-overview.jpg)
+![Project Overview](/cases/Testimage-1.jpg)
 
 ## Our Approach
 
@@ -37,7 +37,7 @@ Users can collaborate in real-time with live updates and instant notifications.
 ### Advanced Analytics
 Comprehensive dashboard with detailed insights and reporting capabilities.
 
-![Analytics Dashboard](/cases/project-alpha-analytics.jpg)
+![Analytics Dashboard](/cases/Testimage-2.png)
 
 ### Mobile-First Design
 Responsive design that works perfectly across all devices.

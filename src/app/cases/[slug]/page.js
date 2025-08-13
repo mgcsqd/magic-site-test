@@ -3,15 +3,14 @@ import Image from "next/image";
 import { getAllCaseSlugs, getCaseBySlug, markdownToHtml } from "@/lib/cases";
 import styles from "./page.module.css";
 
-// Generate static params for all cases
 export async function generateStaticParams() {
   const slugs = getAllCaseSlugs();
   return slugs.map((slug) => ({ slug }));
 }
 
-// Generate metadata for each case
 export async function generateMetadata({ params }) {
-  const caseData = getCaseBySlug(params.slug, ["title", "summary"]);
+  const { slug } = await params;
+  const caseData = getCaseBySlug(slug, ["title", "summary"]);
 
   if (!caseData) {
     return {
@@ -26,7 +25,8 @@ export async function generateMetadata({ params }) {
 }
 
 export default async function CasePage({ params }) {
-  const caseData = getCaseBySlug(params.slug, [
+  const { slug } = await params;
+  const caseData = getCaseBySlug(slug, [
     "title",
     "summary",
     "date",

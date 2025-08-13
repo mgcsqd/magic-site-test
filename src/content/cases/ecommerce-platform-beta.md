@@ -6,7 +6,7 @@ category: "E-commerce"
 client: "Retail Solutions Ltd."
 duration: "4 months"
 featured: true
-image: "/cases/ecommerce-beta-hero.jpg"
+image: "/cases/Testimage-2.png"
 tags: ["Next.js", "Stripe", "PostgreSQL"]
 ---
 
@@ -18,7 +18,7 @@ A comprehensive e-commerce platform built for Retail Solutions Ltd., featuring a
 
 This project involved creating a full-featured e-commerce platform from the ground up, including:
 
-![E-commerce Dashboard](/cases/ecommerce-beta-dashboard.jpg)
+![E-commerce Dashboard](/cases/Testimage-2.png)
 
 ## Technical Implementation
 
