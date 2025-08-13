@@ -1,0 +1,54 @@
+.page {
+  --image-width: 180px;
+  --image-height: 38px;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6rem;
+  min-height: 100vh;
+}
+
+.featuredCases {
+  padding: var(--space-xxl) 0;
+  background: var(--color-background-light, #fafafa);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-lg);
+}
+
+.sectionTitle {
+  text-align: center;
+  font-size: var(--font-size-xxl);
+  font-weight: 700;
+  margin-bottom: var(--space-xl);
+  color: var(--color-text-primary);
+}
+
+.casesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: var(--space-xl);
+  margin-bottom: var(--space-xl);
+}
+
+.sectionFooter {
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .casesGrid {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+  }
+
+  .sectionTitle {
+    font-size: var(--font-size-xl);
+  }
+}
