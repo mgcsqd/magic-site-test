@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import Image from "next/image";
+import Link from "next/link";
 import { getAllCaseSlugs, getCaseBySlug, markdownToHtml } from "@/lib/cases";
 import styles from "./page.module.css";
 
@@ -112,9 +113,9 @@ export default async function CasePage({ params }) {
 
       {/* Navigation */}
       <div className={styles.navigation}>
-        <a href="/cases" className={styles.backLink}>
+        <Link href="/cases" className={styles.backLink}>
           ← Back to Cases
-        </a>
+        </Link>
       </div>
     </article>
   );
