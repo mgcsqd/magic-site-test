@@ -2,6 +2,7 @@
 
 import React from "react";
 import Button from "@/components/01_Atoms/Button/Button";
+import Input from "@/components/01_Atoms/Input/Input";
 import styles from "./Form.module.css";
 
 export default function FormSection() {
@@ -20,40 +21,11 @@ export default function FormSection() {
               Free analysis of your business
             </h2>
             <form className={styles.form} onSubmit={onSubmit}>
-              <label className={styles.srOnly} htmlFor="name">
-                Your name
-              </label>
-              <input
-                id="name"
-                name="name"
-                type="text"
-                placeholder="Your name"
-                className={styles.input}
-                required
-              />
+              <Input name="name" placeholder="Your name" required />
 
-              <label className={styles.srOnly} htmlFor="telegram">
-                Telegram
-              </label>
-              <input
-                id="telegram"
-                name="telegram"
-                type="text"
-                placeholder="Telegram"
-                className={styles.input}
-              />
+              <Input name="telegram" placeholder="Telegram" />
 
-              <label className={styles.srOnly} htmlFor="email">
-                Email
-              </label>
-              <input
-                id="email"
-                name="email"
-                type="email"
-                placeholder="Email"
-                className={styles.input}
-                required
-              />
+              <Input name="email" placeholder="Email" type="email" required />
 
               <div className={styles.actions}>
                 <Button

@@ -35,6 +35,7 @@ body {
 .bold {
   font-family: "HelveticaNeueCyr-Bold", Arial, sans-serif;
 }
+
 .display {
   font-size: var(--size-display);
   line-height: var(--height-display);
