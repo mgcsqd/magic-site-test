@@ -11,7 +11,6 @@
 
 .title {
   font-size: var(--font-size-xxl);
-  font-weight: 700;
   margin-bottom: var(--space-md);
   color: var(--color-text-primary);
 }

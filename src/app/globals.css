@@ -39,6 +39,7 @@ h2,
 h3,
 h4 {
   font-family: "HelveticaNeueCyr-Roman", Arial, sans-serif !important;
+  all: unset;
 }
 
 h1 {

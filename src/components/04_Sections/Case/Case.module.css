@@ -63,9 +63,7 @@
   border-radius: var(--space-400);
   border: var(--stroke-primary);
   font-size: var(--size-label);
-  font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.5px;
 }
 
 .date {
