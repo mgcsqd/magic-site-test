@@ -33,3 +33,30 @@ a {
     color-scheme: dark;
   }
 }
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "HelveticaNeueCyr-Roman", Arial, sans-serif !important;
+}
+
+h1 {
+  font-size: var(--size-h1);
+  line-height: var(--height-h1);
+}
+
+h2 {
+  font-size: var(--size-h2);
+  line-height: var(--height-h2);
+}
+
+h3 {
+  font-size: var(--size-h3);
+  line-height: var(--height-h3);
+}
+
+h4 {
+  font-size: var(--size-h4);
+  line-height: var(--height-h4);
+}
