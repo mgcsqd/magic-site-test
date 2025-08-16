@@ -4,6 +4,7 @@ import React from "react";
 import Button from "@/components/01_Atoms/Button/Button";
 import Input from "@/components/01_Atoms/Input/Input";
 import styles from "./Form.module.css";
+import Tag from "@/components/01_Atoms/Tag/Tag";
 
 export default function FormSection() {
   function onSubmit(e) {
@@ -45,10 +46,10 @@ export default function FormSection() {
               For your convenience, we offer a free analysis of your business.
               This way, you can assess our competencies and proposed solutions.
             </p>
-            <div className={styles.chips} aria-label="topics">
-              <span className={styles.chip}>Analytics</span>
-              <span className={styles.chip}>Audit</span>
-              <span className={styles.chip}>Prototype</span>
+            <div className={styles.tags} aria-label="topics">
+              <Tag>Analytics</Tag>
+              <Tag>Audit</Tag>
+              <Tag>Prototype</Tag>
             </div>
           </div>
         </div>

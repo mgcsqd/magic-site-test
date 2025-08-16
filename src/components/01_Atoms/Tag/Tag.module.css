@@ -1,0 +1,17 @@
+/* Default tag style using only space and theme variables */
+.tag {
+  display: inline-block;
+  background: var(--foreground-secondary-rest);
+  color: var(--text-primary);
+  border-radius: var(--space-1000);
+  padding: var(--space-150) var(--space-200);
+  font-size: var(--size-label);
+  line-height: var(--height-label);
+  font-family: var(--size-label);
+  line-height: var(--height-label);
+  transition: background 0.2s;
+}
+
+.tag:hover {
+  background: var(--foreground-secondary-hover);
+}

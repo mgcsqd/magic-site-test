@@ -71,19 +71,10 @@
   margin: 0 0 var(--space-500);
 }
 
-.chips {
+.tags {
   display: flex;
-  gap: var(--space-200);
+  gap: var(--space-75);
   flex-wrap: wrap;
-}
-
-.chip {
-  background: var(--white-100);
-  color: var(--woodsmoke-900);
-  border-radius: var(--space-200);
-  padding: var(--space-75) var(--space-200);
-  font-size: var(--size-label);
-  line-height: var(--height-label);
 }
 
 .srOnly {

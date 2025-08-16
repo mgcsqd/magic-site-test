@@ -14,11 +14,11 @@
 .input {
   width: 100%;
   height: calc(var(--space-700) + var(--space-25));
-  background: var(--foreground-primary-rest);
+  background: var(--foreground-secondary-rest);
   color: var(--text-primary);
   border: 1px solid var(--stroke-secondary);
   border-radius: var(--space-150);
-  padding-inline: var(--space-400);
+  padding-inline: var(--space-200);
   outline: none;
   font-size: var(--size-body);
   line-height: var(--height-body);
