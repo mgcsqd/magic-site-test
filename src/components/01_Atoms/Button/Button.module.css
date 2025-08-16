@@ -6,6 +6,7 @@
   line-height: var(--height-body);
   padding: var(--space-200) var(--space-350);
   border-radius: 1000;
+  border: none;
 }
 
 .outline {
