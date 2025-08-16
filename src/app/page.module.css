@@ -33,7 +33,7 @@
   text-align: start;
   font-size: var(--size-h2);
   line-height: var(--height-h2);
-  margin-bottom: var(--space-100);
+  margin-bottom: var(--space-200);
   color: var(--text-primary);
 }
 
@@ -51,7 +51,7 @@
 @media (max-width: 768px) {
   .casesGrid {
     grid-template-columns: 1fr;
-    gap: var(--space-500);
+    gap: var(--space-100);
   }
 
   .sectionTitle {
