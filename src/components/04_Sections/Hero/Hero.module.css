@@ -1,14 +1,3 @@
-.sketchBg {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  width: 100%;
-  height: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  pointer-events: none;
-}
 /* Center the logo and make SVG responsive */
 
 .heroContainer {
@@ -32,7 +21,7 @@
   position: absolute;
   top: 50%;
   left: 50%;
-  width: calc(100vw - 2 * var(--space-800));
+  width: calc(100vw - 2 * var(--space-200));
   min-width: 0;
   height: auto;
   transform: translate(-50%, -50%);

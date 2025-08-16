@@ -1,9 +1,9 @@
 .sketchBg {
   position: absolute;
-  top: 60%;
+  top: 50%;
   left: 50%;
-  width: 75vw;
-  height: 75vw;
+  width: 90vw;
+  height: 90vw;
   transform: translate(-50%, -50%);
   z-index: -1;
 }
