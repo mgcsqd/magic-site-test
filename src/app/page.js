@@ -7,7 +7,7 @@ import Nav from "@/components/03_Organisms/Nav/Nav"; // Import the Nav component
 import StackSection from "@/components/04_Sections/Stacks/StackSection";
 import Team from "@/components/04_Sections/Team/Team";
 import ShaderSketch from "@/components/01_Atoms/Sketch/Sketch";
-import Case from "@/components/04_Sections/Case/Case";
+import Case from "@/components/03_Organisms/CaseCard/Case";
 import FormSection from "@/components/04_Sections/Form/Form"; // Import the new Form section
 import { getFeaturedCases } from "@/lib/cases";
 
