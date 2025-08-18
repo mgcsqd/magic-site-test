@@ -18,19 +18,6 @@ const Case = ({
 }) => {
   return (
     <Link href={`/cases/${slug}`} className={styles.caseCard}>
-      {image && (
-        <div className={styles.imageContainer}>
-          <Image
-            src={image}
-            alt={title}
-            width={400}
-            height={250}
-            className={styles.image}
-          />
-          {/* {featured && <div className={styles.featuredBadge}>Featured</div>} */}
-        </div>
-      )}
-
       <div className={styles.content}>
         <div className={styles.header}>
           <span className={styles.category}>{category}</span>
@@ -64,6 +51,19 @@ const Case = ({
           Read Case Study
         </Button>
       </div>
+
+      {image && (
+        <div className={styles.imageContainer}>
+          <Image
+            src={image}
+            alt={title}
+            width={400}
+            height={250}
+            className={styles.image}
+          />
+          {/* {featured && <div className={styles.featuredBadge}>Featured</div>} */}
+        </div>
+      )}
     </Link>
   );
 };

@@ -23,8 +23,8 @@
 }
 
 .casesGrid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  display: flex;
+  flex-direction: column;
   gap: var(--space-100);
   margin-bottom: var(--space-100);
 }
@@ -33,7 +33,7 @@
   text-align: center;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 767px) {
   .casesGrid {
     grid-template-columns: 1fr;
     gap: var(--space-100);

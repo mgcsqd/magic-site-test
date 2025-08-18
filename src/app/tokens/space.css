@@ -137,7 +137,7 @@
 }
 
 /* Desktop ≥ 1024px */
-@media (min-width: 1280px) {
+@media (min-width: 1024px) {
   :root {
     /* font sizes */
     --size-display: var(--space-1700);

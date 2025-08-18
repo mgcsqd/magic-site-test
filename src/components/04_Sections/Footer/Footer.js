@@ -8,9 +8,7 @@ export default function Footer() {
         <span className={styles.copyright}>
           &copy; {new Date().getFullYear()} Magic Studio. All rights reserved.
         </span>
-        <span className={styles.madeby}>
-          Made with <span className={styles.heart}>♥</span> by Magic Team
-        </span>
+        <span className={styles.madeby}></span>
       </div>
     </footer>
   );
