@@ -1,16 +1,33 @@
+/* stage */
 .stats {
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  align-items: center;
+  position: relative;
+  width: min(75vw, 520px);
+  height: min(75vw, 520px);
+  margin: 0 auto;
+  overflow: visible;
 }
 
-/* First: left */
+/* circle base */
+.stat {
+  position: absolute;
+  inset: 0; /* anchor to stage */
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  transform: rotate(-15deg); /* tilt like the mock */
+}
+
+/* counter-rotate content so text is straight */
+.statInner {
+  transform: rotate(15deg);
+  text-align: center;
+}
+
+/* positions + colors */
 .first {
-  position: relative;
-  left: 0;
-  transform: translate(-50%, 0%) rotate(-15deg);
-  top: 0px;
+  transform: translateX(-35%) rotate(-15deg);
   z-index: 1;
   background: radial-gradient(
     circle at 50% 50%,
@@ -18,13 +35,8 @@
     var(--orange-100) 100%
   );
 }
-
-/* Second: center */
 .second {
-  position: relative;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, 10%) rotate(-15deg);
+  transform: translateX(0) rotate(-15deg);
   z-index: 2;
   background: radial-gradient(
     circle at 50% 50%,
@@ -32,37 +44,12 @@
     var(--red-400) 100%
   );
 }
-
-/* Third: left, below first */
 .third {
+  transform: translateX(35%) rotate(-15deg);
+  z-index: 1;
   background: radial-gradient(
     circle at 50% 50%,
     var(--violet-400) 0%,
     var(--purple-100) 100%
   );
-}
-
-.teamSection {
-  padding: var(--base-margin);
-  width: 100%;
-  height: 100vh;
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-200);
-}
-
-.title {
-  font-size: var(--size-h1);
-  line-height: var(--height-h1);
-  font-family: "HelveticaNeueCyr-Medium", Arial, sans-serif;
-  display: flex;
-  flex-direction: column;
-  padding-bottom: var(--space-200);
-}
-
-.subtitle {
-  font-size: var(--size-h3);
-  line-height: var(--height-h3);
-  font-family: "HelveticaNeueCyr-Roman", Arial, sans-serif;
-  color: var(--text-secondary);
 }
