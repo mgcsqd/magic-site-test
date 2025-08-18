@@ -32,7 +32,7 @@
   font-size: var(--size-h1);
   line-height: var(--height-h1);
   color: var(--text-primary);
-  padding-bottom: var(--space-200);
+  padding-bottom: var(--space-600);
 }
 
 .form {
