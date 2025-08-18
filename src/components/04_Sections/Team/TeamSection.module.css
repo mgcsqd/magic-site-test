@@ -1,3 +1,47 @@
+.stats {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+/* First: left */
+.first {
+  position: relative;
+  left: 0;
+  transform: translate(-50%, 0%) rotate(-15deg);
+  top: 0px;
+  z-index: 1;
+  background: radial-gradient(
+    circle at 50% 50%,
+    var(--yellow-100) 0%,
+    var(--orange-100) 100%
+  );
+}
+
+/* Second: center */
+.second {
+  position: relative;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, 10%) rotate(-15deg);
+  z-index: 2;
+  background: radial-gradient(
+    circle at 50% 50%,
+    var(--pink-100) 0%,
+    var(--red-400) 100%
+  );
+}
+
+/* Third: left, below first */
+.third {
+  background: radial-gradient(
+    circle at 50% 50%,
+    var(--violet-400) 0%,
+    var(--purple-100) 100%
+  );
+}
+
 .teamSection {
   padding: var(--base-margin);
   width: 100%;
@@ -11,6 +55,9 @@
   font-size: var(--size-h1);
   line-height: var(--height-h1);
   font-family: "HelveticaNeueCyr-Medium", Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: var(--space-200);
 }
 
 .subtitle {
