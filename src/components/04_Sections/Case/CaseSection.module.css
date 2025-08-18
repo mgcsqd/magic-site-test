@@ -40,7 +40,7 @@
   }
 
   .sectionTitle {
-    font-size: var(--size-h3);
-    line-height: var(--height-h3);
+    font-size: var(--size-h1);
+    line-height: var(--height-h1);
   }
 }

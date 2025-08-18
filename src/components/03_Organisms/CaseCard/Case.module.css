@@ -120,4 +120,11 @@
 }
 
 @media (max-width: 768px) {
+  .caseCard {
+    flex-direction: column;
+    flex-direction: column-reverse;
+  }
+  .content {
+    width: 100%;
+  }
 }
