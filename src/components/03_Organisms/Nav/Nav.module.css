@@ -1,24 +1,19 @@
 /* Hamburger button only visible on mobile */
+
 .hamburger {
   display: none;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  width: 40px;
-  height: 40px;
   background: none;
   border: none;
   cursor: pointer;
-  z-index: 201;
+  padding: 0;
 }
 
-.hamburgerBar {
-  width: 24px;
-  height: 3px;
-  background: var(--text-primary);
-  margin: 3px 0;
-  border-radius: 2px;
-  transition: all 0.2s;
+.hamburgerIcon {
+  width: var(--space-300);
+  height: var(--space-300);
+  display: block;
+  width: var(--space-300);
+  height: var(--space-300);
 }
 
 .mobileMenu {
@@ -99,12 +94,14 @@
   }
   .hamburger {
     display: flex;
+    padding: var(--space-100);
   }
 }
 
 @media (max-width: 393px) {
   .hamburger {
     display: flex;
+    padding: var(--space-100);
   }
   .left {
     display: none;
