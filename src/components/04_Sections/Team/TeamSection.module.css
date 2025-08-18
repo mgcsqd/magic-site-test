@@ -1,3 +1,22 @@
+.top {
+  padding: var(--space-200);
+}
+
+.title {
+  font-size: var(--size-h1);
+  line-height: var(--height-h1);
+  font-family: "HelveticaNeueCyr-Medium", Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: var(--space-200);
+}
+.subtitle {
+  font-size: var(--size-h3);
+  line-height: var(--height-h3);
+  font-family: "HelveticaNeueCyr-Roman", Arial, sans-serif;
+  color: var(--text-secondary);
+}
+
 /* stage */
 .stats {
   position: relative;
@@ -5,6 +24,10 @@
   height: min(75vw, 520px);
   margin: 0 auto;
   overflow: visible;
+}
+
+.statsContainer {
+  padding: var(--space-400);
 }
 
 /* circle base */
@@ -21,14 +44,13 @@
 
 /* counter-rotate content so text is straight */
 .statInner {
-  transform: rotate(15deg);
   text-align: center;
 }
 
 /* positions + colors */
 .first {
   transform: translateX(-35%) rotate(-15deg);
-  z-index: 1;
+  z-index: -3;
   background: radial-gradient(
     circle at 50% 50%,
     var(--yellow-100) 0%,
@@ -36,8 +58,8 @@
   );
 }
 .second {
-  transform: translateX(0) rotate(-15deg);
-  z-index: 2;
+  transform: translateX(0) rotate(0deg);
+  z-index: -2;
   background: radial-gradient(
     circle at 50% 50%,
     var(--pink-100) 0%,
@@ -45,11 +67,20 @@
   );
 }
 .third {
-  transform: translateX(35%) rotate(-15deg);
-  z-index: 1;
+  transform: translateX(35%) rotate(15deg);
+  z-index: -3;
   background: radial-gradient(
     circle at 50% 50%,
     var(--violet-400) 0%,
     var(--purple-100) 100%
   );
+}
+
+.cta {
+  padding: var(--space-400);
+}
+
+.ctaButton {
+  width: 100%;
+  border-radius: 16px;
 }

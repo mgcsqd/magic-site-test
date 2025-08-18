@@ -28,11 +28,13 @@
 }
 
 .desc {
-  font-size: var(--size-label);
-  line-height: var(--height-label);
+  font-size: var(--size-h3);
+  line-height: var(--height-h3);
   color: var(--text-primary);
   text-align: center;
-  font-family: "HelveticaNeueCyr-Roman", sans-serif;
+  font-family: "HelveticaNeueCyr-Medium", sans-serif;
+  display: flex;
+  padding-top: var(--space-100);
 }
 
 .noise {
