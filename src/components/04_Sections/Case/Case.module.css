@@ -76,12 +76,15 @@
   font-size: var(--size-h3);
   line-height: var(--height-h3);
   color: var(--text-primary);
+  display: flex;
+  padding-bottom: var(--space-200);
 }
 
 .summary {
   color: var(--text-secondary);
   margin-bottom: var(--space-200);
-  line-height: 1.6;
+  font-size: var(--size-body);
+  line-height: var(--height-body);
   display: -webkit-box;
   -webkit-line-clamp: 3;
   line-clamp: 3;

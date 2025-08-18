@@ -1,6 +1,6 @@
 .accent {
   font-family: "HelveticaNeueCyr-Bold", Arial, sans-serif;
-  background-color: var(--blue-100);
+  background-color: var(--blue-400);
   color: var(--white-100);
   font-size: var(--size-body);
   line-height: var(--height-body);

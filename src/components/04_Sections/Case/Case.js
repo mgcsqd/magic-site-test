@@ -47,7 +47,7 @@ const Case = ({
 
         {/* {client && <p className={styles.client}>Client: {client}</p>} */}
 
-        {tags && tags.length > 0 && (
+        {/* {tags && tags.length > 0 && (
           <div className={styles.tags}>
             {tags.slice(0, 3).map((tag) => (
               <Tag key={tag} className={styles.tag}>
@@ -58,7 +58,7 @@ const Case = ({
               <Tag className={styles.tag}>+{tags.length - 3} more</Tag>
             )}
           </div>
-        )}
+        )} */}
 
         <Button className={styles.readMore} variant="accent" type="button">
           Read Case Study
