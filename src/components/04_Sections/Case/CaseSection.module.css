@@ -1,0 +1,46 @@
+/* Reuse styles from page.module.css for now, or move them here if you want to decouple later. */
+.featuredCases {
+  padding: var(--space-200);
+  background: var(--background-color);
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.sectionTitle {
+  text-align: start;
+  font-size: var(--size-h1);
+  line-height: var(--height-h1);
+  margin-bottom: var(--space-200);
+  color: var(--text-primary);
+}
+
+.casesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: var(--space-100);
+  margin-bottom: var(--space-100);
+}
+
+.sectionFooter {
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .casesGrid {
+    grid-template-columns: 1fr;
+    gap: var(--space-100);
+  }
+
+  .sectionTitle {
+    font-size: var(--size-h3);
+    line-height: var(--height-h3);
+  }
+}
