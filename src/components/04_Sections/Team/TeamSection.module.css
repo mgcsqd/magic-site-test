@@ -36,7 +36,6 @@
   inset: 0; /* anchor to stage */
   width: 100%;
   height: 100%;
-  border-radius: 50%;
   display: grid;
   place-items: center;
   transform: rotate(-15deg); /* tilt like the mock */
@@ -56,6 +55,7 @@
     var(--yellow-100) 0%,
     var(--orange-100) 100%
   );
+  border-radius: 10000px;
 }
 .second {
   transform: translateX(0) rotate(0deg);
@@ -65,6 +65,7 @@
     var(--pink-100) 0%,
     var(--red-400) 100%
   );
+  border-radius: 10000px;
 }
 .third {
   transform: translateX(35%) rotate(15deg);
@@ -74,6 +75,7 @@
     var(--violet-400) 0%,
     var(--purple-100) 100%
   );
+  border-radius: 10000px;
 }
 
 .cta {
